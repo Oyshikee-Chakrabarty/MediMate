@@ -54,7 +54,7 @@ MediMate is a cross-platform medication reminder and management application buil
       </a>
     </td>
     <td align="center" width="33.33%">
-      <a href="https://github.com/dipu-basak">
+      <a href="https://dipu-basak.github.io/dipu-basak/">
         <img src="https://github.com/dipu-basak.png?size=120" width="100" style="border-radius: 50%;" alt="Dipu Basak" />
         <br />
         <sub><b>Dipu </b></sub>
